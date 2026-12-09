@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: python-ci-cd-demo
-Version: 0.1.0
-Summary: Python CI/CD automation demo
-Requires-Python: >=3.12
-Provides-Extra: test
-Requires-Dist: pytest; extra == "test"
-Requires-Dist: ruff; extra == "test"

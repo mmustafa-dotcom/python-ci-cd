@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
